@@ -1,0 +1,11 @@
+yogender_dbt_tutorial:
+  outputs:
+    dev:
+      catalog: dbt_data
+      host: dbc-84d23859-3769.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/892e487a56f39acb
+      schema: default
+      threads: 1
+      token: dapi004fd4bee97c98868111b21c7ed41889
+      type: databricks
+  target: dev

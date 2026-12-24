@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: bronze_orders #  Must match the filename of a model -- including case sensitivity.
+    columns:
+        - name: discount_pct
+          data_tests:
+            - generic_test_less_than_zero
+
+    config:
+      materialized: table
+
+
+  - name: bronze_products #  Must match the filename of a model -- including case sensitivity.
+    columns:
+      - name: product_id
+        data_tests:
+          - unique
+          - not_null
+
+      - name: product_name
+        data_tests:
+          - not_null
+
+      - name: category
+        data_tests:
+          - not_null
+    config:
+      materialized: incremental
+
+  - name: bronze_customers #  Must match the filename of a model -- including case sensitivity.
+    columns:
+      - name: is_prime_member
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Yes','yes','YES','no','No','NO']
+    config:
+      materialized: table
+
