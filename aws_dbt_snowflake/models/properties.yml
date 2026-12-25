@@ -1,0 +1,13 @@
+version: 1
+models:
+  - name: raw_process
+    config:
+      materialized: table
+
+  - name: filtered_raw
+    config:
+      materialized: table
+
+  - name: enriched_raw
+    config:
+      materialized: table

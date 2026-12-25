@@ -1,0 +1,13 @@
+aws_dbt_snowflake:
+  outputs:
+    dev:
+      account: SCIIMNK-IE05888
+      database: DATASERVICE_CATALOG
+      password: $Ulwarrior_123$
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: RITURJ101
+      warehouse: DBT_WH
+  target: dev

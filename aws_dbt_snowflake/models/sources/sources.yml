@@ -1,0 +1,38 @@
+sources:
+  - name: dbt_staging
+    database: dataservice_catalog
+    schema: dbt_staging
+    tables:
+      - name: LISTINGS
+      - name: HOSTS
+      - name: BOOKINGS
+
+  - name: raw_data_process
+    database: dataservice_catalog
+    schema: raw_data_process
+    tables:
+      - name: raw_listings
+      - name: raw_hosts
+      - name: raw_bookings
+
+  - name: enriched_raw
+    database: dataservice_catalog
+    schema: enriched_raw
+    tables:
+      - name: enriched_listings
+      - name: enriched_hosts
+      - name: enriched_bookings
+
+  - name: filtered_raw
+    database: dataservice_catalog
+    schema: filtered_raw
+    tables:
+      - name: filtered_listings
+      - name: filtered_hosts
+      - name: filtered_bookings
+
+  - name: data_final
+    database: dataservice_catalog
+    schema: data_final
+    tables:
+      - name: bookings_single_view
