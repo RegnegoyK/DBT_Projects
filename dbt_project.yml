@@ -35,22 +35,19 @@ models:
     raw_process:
       +materialized: table
       +schema: raw_data_process
-      +tags: ["raw"]
 
     filtered_raw:
       +materialized: table
       +schema: filtered_raw
-      +tags: ["filtered"]
 
     enriched_raw:
       +materialized: table
       +schema: enriched_raw
-      +tags: ["enriched"]
+
 
     data_final:
       +materialized: table
       +schema: data_final
-      +tags: ["final"]
       ephemeral:
         +materialized: ephemeral
 
